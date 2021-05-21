@@ -51,7 +51,7 @@
 * followerId references Users table
 * userFollowedId references Users table
 
-## Bonus: Likes
+## Likes
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer|not null, primary key|
