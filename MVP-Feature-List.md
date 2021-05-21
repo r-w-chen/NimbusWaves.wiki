@@ -1,5 +1,6 @@
 # MVP Feature List
 
+NimbusWaves, a SoundCloud clone, is a web app where aspiring artists can share their music.
 
 # MVP List
 
