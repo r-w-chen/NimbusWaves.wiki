@@ -16,7 +16,7 @@
 ## 2. Hosting on Heroku 
 
 ## 3. Songs
-* Logged in user upload songs
+* Logged in user can upload songs
 * Logged in user can delete their own songs 
 
 ## 4. Posting Comments to Songs
@@ -45,7 +45,7 @@
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
-* Users can search for a song by song title or by username 
+* Users can search for a song by song title, username, or genre
 * Users can create playlists and add multiple songs to each playlist
 * All songs liked by a user will display as a playlist
 * Wave forms are rendered when a song is playing
