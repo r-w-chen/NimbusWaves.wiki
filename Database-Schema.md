@@ -1,4 +1,4 @@
-[](https://github.com/r-w-chen/sc-clone/blob/main/db-diagram/soundcloud-clone.png)
+![db-diagram](https://github.com/r-w-chen/sc-clone/blob/main/db-diagram/soundcloud-clone.png)
 
 ## Users
 
