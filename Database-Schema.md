@@ -1,3 +1,5 @@
+[](https://github.com/r-w-chen/sc-clone/blob/main/db-diagram/soundcloud-clone.png)
+
 ## Users
 
 | column name | data type | details |
