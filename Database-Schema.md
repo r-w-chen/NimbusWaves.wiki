@@ -21,7 +21,7 @@
 |audio|varchar|not null|
 |genre|varchar(30)|not null|
 |userId|integer|not null|
-|playlistId|varchar||
+|playlistId|integer||
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 * userId references Users table
