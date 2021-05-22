@@ -21,7 +21,7 @@
 |audio|varchar|not null|
 |genre|varchar(30)|not null|
 |userId|integer|not null|
-|hashedPassword|varchar|not null, binary string|
+|playlistId|varchar||
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 * userId references Users table
